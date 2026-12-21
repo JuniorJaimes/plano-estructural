@@ -1,0 +1,13 @@
+{
+  "name": "visor-techo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sistema interactivo 3D de despiece y construcción paso a paso del techo desde atrás",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  }
+}

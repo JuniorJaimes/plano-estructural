@@ -1,0 +1,3555 @@
+[
+  {
+    "id": "B-001",
+    "nombre": "Anillo Posterior Eje 1 (A1->D1) (tramo 1/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      6,
+      3.08,
+      0
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-002",
+    "nombre": "Anillo Posterior Eje 1 (A1->D1) (tramo 2/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      6,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      10.3,
+      3.08,
+      0
+    ],
+    "longitud_real_3D": 4.3
+  },
+  {
+    "id": "B-003",
+    "nombre": "Anillo Lateral Este Eje D (D1->D4) (tramo 1/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      10.3,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      10.3,
+      3.08,
+      6
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-004",
+    "nombre": "Anillo Lateral Este Eje D (D1->D4) (tramo 2/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      10.3,
+      3.08,
+      6
+    ],
+    "p2(x,y,z)": [
+      10.3,
+      3.08,
+      11.65
+    ],
+    "longitud_real_3D": 5.65
+  },
+  {
+    "id": "B-005",
+    "nombre": "Anillo Frontal Derecho Eje 4 (D4->P19)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      10.3,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      5.85,
+      3.08,
+      11.65
+    ],
+    "longitud_real_3D": 4.45
+  },
+  {
+    "id": "B-006",
+    "nombre": "Anillo Lateral Derecho Porche (Eje 4->Col.19)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      5.85,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      5.85,
+      3.08,
+      14.4
+    ],
+    "longitud_real_3D": 2.75
+  },
+  {
+    "id": "B-007",
+    "nombre": "Anillo Frontal Porche Eje 5 (Col.19->A5)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      5.85,
+      3.08,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      0,
+      3.08,
+      14.4
+    ],
+    "longitud_real_3D": 5.85
+  },
+  {
+    "id": "B-008",
+    "nombre": "Anillo Lateral Oeste Eje A (A5->A1) (tramo 1/3)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      0,
+      3.08,
+      8.4
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-009",
+    "nombre": "Anillo Lateral Oeste Eje A (A5->A1) (tramo 2/3)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      8.4
+    ],
+    "p2(x,y,z)": [
+      0,
+      3.08,
+      2.4
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-010",
+    "nombre": "Anillo Lateral Oeste Eje A (A5->A1) (tramo 3/3)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      2.4
+    ],
+    "p2(x,y,z)": [
+      0,
+      3.08,
+      0
+    ],
+    "longitud_real_3D": 2.4
+  },
+  {
+    "id": "B-011",
+    "nombre": "Base Hastial Holandés C1-A (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.4435,
+      0.7
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.5588,
+      5.788
+    ],
+    "longitud_real_3D": 5.0893
+  },
+  {
+    "id": "B-012",
+    "nombre": "Base Hastial Holandés C1-A (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.5588,
+      5.788
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.5797,
+      6.7078
+    ],
+    "longitud_real_3D": 0.92
+  },
+  {
+    "id": "B-013",
+    "nombre": "Par Trasero Holandés C1-A",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.4435,
+      0.7
+    ],
+    "longitud_real_3D": 3.4094
+  },
+  {
+    "id": "B-014",
+    "nombre": "Par Delantero Holandés C1-A",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.5797,
+      6.7078
+    ],
+    "longitud_real_3D": 3.0318
+  },
+  {
+    "id": "B-015",
+    "nombre": "Pendolón Holandés C1-A",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.5156,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      4.6729,
+      3.88
+    ],
+    "longitud_real_3D": 1.1573
+  },
+  {
+    "id": "B-016",
+    "nombre": "Puntal Apoyo Eje A2",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.5156,
+      3.88
+    ],
+    "longitud_real_3D": 0.8245
+  },
+  {
+    "id": "B-017",
+    "nombre": "Tornapunta Eje A2",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.5156,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      4.0582,
+      2.29
+    ],
+    "longitud_real_3D": 1.68
+  },
+  {
+    "id": "B-018",
+    "nombre": "Tirante Triángulo C1-B (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.08,
+      6
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-019",
+    "nombre": "Tirante Triángulo C1-B (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      6
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.08,
+      7.76
+    ],
+    "longitud_real_3D": 1.76
+  },
+  {
+    "id": "B-020",
+    "nombre": "Hipotenusa Trasera C1-B",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 4.8031
+  },
+  {
+    "id": "B-021",
+    "nombre": "Pendolón Central C1-B",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      4.6729,
+      3.88
+    ],
+    "longitud_real_3D": 1.5929
+  },
+  {
+    "id": "B-022",
+    "nombre": "Montante Trasero C1-B",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      1.94
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.9229,
+      1.94
+    ],
+    "longitud_real_3D": 0.8429
+  },
+  {
+    "id": "B-023",
+    "nombre": "Diagonal Trasera C1-B",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.9229,
+      1.94
+    ],
+    "longitud_real_3D": 2.1152
+  },
+  {
+    "id": "B-024",
+    "nombre": "Tirante Triángulo C1-C (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.08,
+      6
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-025",
+    "nombre": "Tirante Triángulo C1-C (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      6
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.08,
+      7.76
+    ],
+    "longitud_real_3D": 1.76
+  },
+  {
+    "id": "B-026",
+    "nombre": "Hipotenusa Trasera C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 4.8031
+  },
+  {
+    "id": "B-027",
+    "nombre": "Hipotenusa Delantera C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2541,
+      7.55
+    ],
+    "longitud_real_3D": 3.9347
+  },
+  {
+    "id": "B-028",
+    "nombre": "Pendolón Central C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.6729,
+      3.88
+    ],
+    "longitud_real_3D": 1.5929
+  },
+  {
+    "id": "B-029",
+    "nombre": "Montante Trasero C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      1.94
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.9229,
+      1.94
+    ],
+    "longitud_real_3D": 0.8429
+  },
+  {
+    "id": "B-030",
+    "nombre": "Diagonal Trasera C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.9229,
+      1.94
+    ],
+    "longitud_real_3D": 2.1152
+  },
+  {
+    "id": "B-031",
+    "nombre": "Montante Delantero C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      5.4
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.0853,
+      5.4
+    ],
+    "longitud_real_3D": 1.0053
+  },
+  {
+    "id": "B-032",
+    "nombre": "Diagonal Delantera C1-C",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.0853,
+      5.4
+    ],
+    "longitud_real_3D": 1.8223
+  },
+  {
+    "id": "B-033",
+    "nombre": "Base Hastial Holandés C1-D (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      3.4435,
+      0.7
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4435,
+      6.14
+    ],
+    "longitud_real_3D": 5.44
+  },
+  {
+    "id": "B-034",
+    "nombre": "Base Hastial Holandés C1-D (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      3.4435,
+      6.14
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4435,
+      7.06
+    ],
+    "longitud_real_3D": 0.92
+  },
+  {
+    "id": "B-035",
+    "nombre": "Par Trasero Holandés C1-D",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4435,
+      0.7
+    ],
+    "longitud_real_3D": 3.4094
+  },
+  {
+    "id": "B-036",
+    "nombre": "Par Delantero Holandés C1-D",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      4.6729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4435,
+      7.06
+    ],
+    "longitud_real_3D": 3.4094
+  },
+  {
+    "id": "B-037",
+    "nombre": "Pendolón Holandés C1-D",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      3.4435,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.6729,
+      3.88
+    ],
+    "longitud_real_3D": 1.2294
+  },
+  {
+    "id": "B-038",
+    "nombre": "Puntal Apoyo Eje D2",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.08,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4435,
+      3.88
+    ],
+    "longitud_real_3D": 0.7888
+  },
+  {
+    "id": "B-039",
+    "nombre": "Tornapunta Eje D2",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      3.4435,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.0582,
+      2.29
+    ],
+    "longitud_real_3D": 1.7047
+  },
+  {
+    "id": "B-040",
+    "nombre": "Cumbrera Principal E-W (Eje 2, hastiales holandeses) (tramo 1/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      0.7,
+      4.6658,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.7,
+      4.6658,
+      3.88
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-041",
+    "nombre": "Cumbrera Principal E-W (Eje 2, hastiales holandeses) (tramo 2/2)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      6.7,
+      4.6658,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.6658,
+      3.88
+    ],
+    "longitud_real_3D": 2.9
+  },
+  {
+    "id": "B-042",
+    "nombre": "Limatesa Holandesa NW (A1->0.70)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.542,
+      2.9648,
+      -0.542
+    ],
+    "p2(x,y,z)": [
+      0.7,
+      3.4449,
+      0.7
+    ],
+    "longitud_real_3D": 1.8209
+  },
+  {
+    "id": "B-043",
+    "nombre": "Limatesa Holandesa NE (D1->9.60)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.842,
+      2.9648,
+      -0.542
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4449,
+      0.7
+    ],
+    "longitud_real_3D": 1.8209
+  },
+  {
+    "id": "B-044",
+    "nombre": "Limatesa Holandesa SE (D3->9.60)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.842,
+      2.9648,
+      8.302
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.4449,
+      7.06
+    ],
+    "longitud_real_3D": 1.8209
+  },
+  {
+    "id": "B-045",
+    "nombre": "Limahoya C2 Oeste (51.8° desde X2=2.925 a alero SW)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      2.925,
+      4.6635,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9316,
+      8.36
+    ],
+    "longitud_real_3D": 5.9578
+  },
+  {
+    "id": "B-046",
+    "nombre": "Limahoya C2 Este (42.93° hacia Punto Triple C3)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      2.925,
+      4.6641,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2453,
+      7.55
+    ],
+    "longitud_real_3D": 5.5718
+  },
+  {
+    "id": "B-047",
+    "nombre": "Limahoya C3 Oeste (45.00° hacia Punto Triple C3)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      8.61,
+      3.9178,
+      5.81
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2451,
+      7.55
+    ],
+    "longitud_real_3D": 2.551
+  },
+  {
+    "id": "B-048",
+    "nombre": "Limahoya C3 Este (45.00° hacia alero x=10.35)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      8.61,
+      3.9178,
+      5.81
+    ],
+    "p2(x,y,z)": [
+      10.35,
+      3.2451,
+      7.55
+    ],
+    "longitud_real_3D": 2.551
+  },
+  {
+    "id": "B-049",
+    "nombre": "Viga de Canal Eje C (Punto Triple->C4)",
+    "capa_color": "azul (#1D4ED8)",
+    "perfil": "100x100x2.25",
+    "p1(x,y,z)": [
+      6.87,
+      3.247,
+      7.55
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.247,
+      11.65
+    ],
+    "longitud_real_3D": 4.1
+  },
+  {
+    "id": "B-050",
+    "nombre": "Tirante Triángulo C2 Eje 3 (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      5.95,
+      3.08,
+      7.76
+    ],
+    "longitud_real_3D": 5.95
+  },
+  {
+    "id": "B-051",
+    "nombre": "Tirante Triángulo C2 Eje 3 (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.95,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.08,
+      7.76
+    ],
+    "longitud_real_3D": 0.92
+  },
+  {
+    "id": "B-052",
+    "nombre": "Hipotenusa Oeste C2 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6712,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      -0.1279,
+      3.1712,
+      7.76
+    ],
+    "longitud_real_3D": 3.4015
+  },
+  {
+    "id": "B-053",
+    "nombre": "Hipotenusa Este C2 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6733,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2544,
+      7.76
+    ],
+    "longitud_real_3D": 4.1924
+  },
+  {
+    "id": "B-054",
+    "nombre": "Pendolón C2 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6733,
+      7.76
+    ],
+    "longitud_real_3D": 1.5933
+  },
+  {
+    "id": "B-055",
+    "nombre": "Diagonal Oeste C2 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.4625,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6712,
+      7.76
+    ],
+    "longitud_real_3D": 2.1612
+  },
+  {
+    "id": "B-056",
+    "nombre": "Diagonal Este C2 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.8975,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6733,
+      7.76
+    ],
+    "longitud_real_3D": 2.5356
+  },
+  {
+    "id": "B-057",
+    "nombre": "Tirante Triángulo C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      5.85,
+      3.08,
+      11.65
+    ],
+    "longitud_real_3D": 5.85
+  },
+  {
+    "id": "B-058",
+    "nombre": "Hipotenusa Oeste C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6712,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9392,
+      11.65
+    ],
+    "longitud_real_3D": 3.9275
+  },
+  {
+    "id": "B-059",
+    "nombre": "Hipotenusa Este C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6733,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2544,
+      11.65
+    ],
+    "longitud_real_3D": 4.1924
+  },
+  {
+    "id": "B-060",
+    "nombre": "Pendolón C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6733,
+      11.65
+    ],
+    "longitud_real_3D": 1.5933
+  },
+  {
+    "id": "B-061",
+    "nombre": "Diagonal Oeste C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.4625,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6712,
+      11.65
+    ],
+    "longitud_real_3D": 2.1612
+  },
+  {
+    "id": "B-062",
+    "nombre": "Diagonal Este C2 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.8975,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6733,
+      11.65
+    ],
+    "longitud_real_3D": 2.5356
+  },
+  {
+    "id": "B-063",
+    "nombre": "Cumbrera Secundaria C2 (N-S, x=2.925 empalmada a ras con C1) (tramo 1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6758,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6758,
+      9.88
+    ],
+    "longitud_real_3D": 6
+  },
+  {
+    "id": "B-064",
+    "nombre": "Cumbrera Secundaria C2 (N-S, x=2.925 empalmada a ras con C1) (tramo 2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6758,
+      9.88
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6758,
+      11.65
+    ],
+    "longitud_real_3D": 1.77
+  },
+  {
+    "id": "B-065",
+    "nombre": "Tirante Triángulo C3 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      10.3,
+      3.08,
+      7.76
+    ],
+    "longitud_real_3D": 3.43
+  },
+  {
+    "id": "B-066",
+    "nombre": "Hipotenusa Oeste C3 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.9268,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2541,
+      7.76
+    ],
+    "longitud_real_3D": 1.8655
+  },
+  {
+    "id": "B-067",
+    "nombre": "Hipotenusa Este C3 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.9268,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      10.35,
+      3.2541,
+      7.76
+    ],
+    "longitud_real_3D": 1.8655
+  },
+  {
+    "id": "B-068",
+    "nombre": "Pendolón C3 Eje 3",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.08,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      8.61,
+      3.9268,
+      7.76
+    ],
+    "longitud_real_3D": 0.8468
+  },
+  {
+    "id": "B-069",
+    "nombre": "Hipotenusa Oeste C3 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.9268,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.2541,
+      11.65
+    ],
+    "longitud_real_3D": 1.8655
+  },
+  {
+    "id": "B-070",
+    "nombre": "Hipotenusa Este C3 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.9268,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      10.35,
+      3.2541,
+      11.65
+    ],
+    "longitud_real_3D": 1.8655
+  },
+  {
+    "id": "B-071",
+    "nombre": "Pendolón C3 Eje 4",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      8.61,
+      3.9268,
+      11.65
+    ],
+    "longitud_real_3D": 0.8468
+  },
+  {
+    "id": "B-072",
+    "nombre": "Cumbrera Secundaria C3 (Zona C-D, hasta Eje 4)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      3.9296,
+      5.81
+    ],
+    "p2(x,y,z)": [
+      8.61,
+      3.9296,
+      11.65
+    ],
+    "longitud_real_3D": 5.84
+  },
+  {
+    "id": "B-073",
+    "nombre": "Viga Dintel Faldón Porche (z=13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.75,
+      3.4599,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4599,
+      13.65
+    ],
+    "longitud_real_3D": 4.35
+  },
+  {
+    "id": "B-074",
+    "nombre": "Par Oeste Hastial Porche (z=13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.67,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      0.75,
+      3.4599,
+      13.65
+    ],
+    "longitud_real_3D": 2.4889
+  },
+  {
+    "id": "B-075",
+    "nombre": "Par Este Hastial Porche (z=13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.67,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4599,
+      13.65
+    ],
+    "longitud_real_3D": 2.4889
+  },
+  {
+    "id": "B-076",
+    "nombre": "Pendolón Central Hastial Porche",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      3.4599,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.67,
+      13.65
+    ],
+    "longitud_real_3D": 1.2101
+  },
+  {
+    "id": "B-077",
+    "nombre": "Par Oeste Porche 4A (z=11.73)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.67,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      0.75,
+      3.4599,
+      11.73
+    ],
+    "longitud_real_3D": 2.4889
+  },
+  {
+    "id": "B-078",
+    "nombre": "Par Este Porche 4A (z=11.73)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.67,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4599,
+      11.73
+    ],
+    "longitud_real_3D": 2.4889
+  },
+  {
+    "id": "B-079",
+    "nombre": "Par Trasero Faldón Lateral Este Porche (z=11.74)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.85,
+      3.1729,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4628,
+      11.74
+    ],
+    "longitud_real_3D": 0.8041
+  },
+  {
+    "id": "B-080",
+    "nombre": "Carrera Faldón Lateral Oeste Porche",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.75,
+      3.4628,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      0.75,
+      3.4628,
+      13.65
+    ],
+    "longitud_real_3D": 2
+  },
+  {
+    "id": "B-081",
+    "nombre": "Carrera Faldón Lateral Este Porche",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.1,
+      3.4628,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4628,
+      13.65
+    ],
+    "longitud_real_3D": 2
+  },
+  {
+    "id": "B-082",
+    "nombre": "Puntal Apoyo Carrera Oeste Porche (Eje 4)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.75,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      0.75,
+      3.6025,
+      11.65
+    ],
+    "longitud_real_3D": 0.5225
+  },
+  {
+    "id": "B-083",
+    "nombre": "Puntal Apoyo Carrera Este Porche (Eje 4)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.1,
+      3.08,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.891,
+      11.65
+    ],
+    "longitud_real_3D": 0.811
+  },
+  {
+    "id": "B-084",
+    "nombre": "Par Lateral Oeste Faldón Porche (z=13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      2.9409,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      0.75,
+      3.4628,
+      13.65
+    ],
+    "longitud_real_3D": 1.4474
+  },
+  {
+    "id": "B-085",
+    "nombre": "Par Lateral Este Faldón Porche (z=13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.45,
+      2.9409,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      5.1,
+      3.4628,
+      13.65
+    ],
+    "longitud_real_3D": 1.4474
+  },
+  {
+    "id": "B-086",
+    "nombre": "Cumbrera Alineada Porche C4 (x=2.925, Eje 4->13.65)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.925,
+      4.6758,
+      11.65
+    ],
+    "p2(x,y,z)": [
+      2.925,
+      4.6758,
+      13.65
+    ],
+    "longitud_real_3D": 2
+  },
+  {
+    "id": "B-087",
+    "nombre": "Limatesa Frontal Oeste 45° (pasa por A5)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.75,
+      3.4643,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      -0.542,
+      2.9648,
+      14.942
+    ],
+    "longitud_real_3D": 1.8942
+  },
+  {
+    "id": "B-088",
+    "nombre": "Limatesa Frontal Este 45° (pasa por Col.19)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.1,
+      3.4643,
+      13.65
+    ],
+    "p2(x,y,z)": [
+      6.392,
+      2.9648,
+      14.942
+    ],
+    "longitud_real_3D": 1.8942
+  },
+  {
+    "id": "B-089",
+    "nombre": "Cruz X1 Paño B-C (1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.3758,
+      3.88
+    ],
+    "longitud_real_3D": 5.3448
+  },
+  {
+    "id": "B-090",
+    "nombre": "Cruz X1 Paño B-C (2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      4.3758,
+      3.88
+    ],
+    "longitud_real_3D": 5.3448
+  },
+  {
+    "id": "B-091",
+    "nombre": "Cruz X2 Paño C-D (1/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.3758,
+      3.88
+    ],
+    "longitud_real_3D": 4.918
+  },
+  {
+    "id": "B-092",
+    "nombre": "Cruz X2 Paño C-D (2/2)",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.6,
+      3.08,
+      0
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.3758,
+      3.88
+    ],
+    "longitud_real_3D": 4.918
+  },
+  {
+    "id": "B-093",
+    "nombre": "Ménsula Alero Posterior Eje 1 x=1.15",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.15,
+      3.1729,
+      0
+    ],
+    "p2(x,y,z)": [
+      1.15,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-094",
+    "nombre": "Ménsula Alero Posterior Eje 1 x=2.29",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.29,
+      3.1729,
+      0
+    ],
+    "p2(x,y,z)": [
+      2.29,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-095",
+    "nombre": "Ménsula Alero Posterior Eje 1 x=5.15",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.15,
+      3.1729,
+      0
+    ],
+    "p2(x,y,z)": [
+      5.15,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-096",
+    "nombre": "Ménsula Alero Posterior Eje 1 x=8.01",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.01,
+      3.1729,
+      0
+    ],
+    "p2(x,y,z)": [
+      8.01,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-097",
+    "nombre": "Ménsula Alero Posterior Eje 1 x=9.15",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.15,
+      3.1729,
+      0
+    ],
+    "p2(x,y,z)": [
+      9.15,
+      2.9409,
+      -0.6
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-098",
+    "nombre": "Ménsula Alero Oeste Eje A z=1.29",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      1.2933
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      1.2933
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-099",
+    "nombre": "Ménsula Alero Oeste Eje A z=2.59",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      2.5867
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      2.5867
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-100",
+    "nombre": "Ménsula Alero Oeste Eje A z=3.88",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      3.88
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-101",
+    "nombre": "Ménsula Alero Oeste Eje A z=5.17",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      5.1733
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      5.1733
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-102",
+    "nombre": "Ménsula Alero Oeste Eje A z=6.47",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      6.4667
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      6.4667
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-103",
+    "nombre": "Ménsula Alero Oeste Eje A z=7.45",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      7.45
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      7.45
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-104",
+    "nombre": "Ménsula Alero Oeste C2 z=9.45",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.092,
+      3.2792,
+      9.45
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9392,
+      9.45
+    ],
+    "longitud_real_3D": 0.771
+  },
+  {
+    "id": "B-105",
+    "nombre": "Ménsula Alero Oeste C2 z=10.55",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.092,
+      3.2792,
+      10.55
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9392,
+      10.55
+    ],
+    "longitud_real_3D": 0.771
+  },
+  {
+    "id": "B-106",
+    "nombre": "Ménsula Alero Este Eje D z=1.29",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.1729,
+      1.2933
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      2.9409,
+      1.2933
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-107",
+    "nombre": "Ménsula Alero Este Eje D z=2.59",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.1729,
+      2.5867
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      2.9409,
+      2.5867
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-108",
+    "nombre": "Ménsula Alero Este Eje D z=3.88",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.1729,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      2.9409,
+      3.88
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-109",
+    "nombre": "Ménsula Alero Este Eje D z=5.17",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.1729,
+      5.1733
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      2.9409,
+      5.1733
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-110",
+    "nombre": "Ménsula Alero Este Eje D z=6.47",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.3,
+      3.1729,
+      6.4667
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      2.9409,
+      6.4667
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-111",
+    "nombre": "Ménsula Alero Lateral Oeste Porche z=12.65",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0,
+      3.1729,
+      12.65
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      2.9409,
+      12.65
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-112",
+    "nombre": "Ménsula Alero Lateral Este Porche z=11.74",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.85,
+      3.1729,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      6.45,
+      2.9409,
+      11.74
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-113",
+    "nombre": "Ménsula Alero Lateral Este Porche z=12.65",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.85,
+      3.1729,
+      12.65
+    ],
+    "p2(x,y,z)": [
+      6.45,
+      2.9409,
+      12.65
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-114",
+    "nombre": "Ménsula Alero Frontal Porche Eje 5 x=1.25",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.25,
+      3.1729,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      1.25,
+      2.9409,
+      15
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-115",
+    "nombre": "Ménsula Alero Frontal Porche Eje 5 x=2.50",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.5,
+      3.1729,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      2.5,
+      2.9409,
+      15
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-116",
+    "nombre": "Ménsula Alero Frontal Porche Eje 5 x=3.75",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.75,
+      3.1729,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      3.75,
+      2.9409,
+      15
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-117",
+    "nombre": "Ménsula Alero Frontal Porche Eje 5 x=4.80",
+    "capa_color": "naranja (#EA580C)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.8,
+      3.1729,
+      14.4
+    ],
+    "p2(x,y,z)": [
+      4.8,
+      2.9409,
+      15
+    ],
+    "longitud_real_3D": 0.6433
+  },
+  {
+    "id": "B-118",
+    "nombre": "Riel Soporte Canal Eje C Oeste (x=6.67)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.67,
+      3.4114,
+      7.55
+    ],
+    "p2(x,y,z)": [
+      6.67,
+      3.4114,
+      11.63
+    ],
+    "longitud_real_3D": 4.08
+  },
+  {
+    "id": "B-119",
+    "nombre": "Riel Soporte Canal Eje C Este (x=7.07)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      7.07,
+      3.4172,
+      7.55
+    ],
+    "p2(x,y,z)": [
+      7.07,
+      3.4172,
+      11.65
+    ],
+    "longitud_real_3D": 4.1
+  },
+  {
+    "id": "B-120",
+    "nombre": "Riel Canal Limahoya C2 Oeste (lado C1)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.5525,
+      4.7007,
+      4.03
+    ],
+    "p2(x,y,z)": [
+      0.725,
+      3.8028,
+      6.3526
+    ],
+    "longitud_real_3D": 3.0888
+  },
+  {
+    "id": "B-121",
+    "nombre": "Riel Canal Limahoya C2 Oeste (lado Holandés)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.625,
+      3.6218,
+      6.4797
+    ],
+    "p2(x,y,z)": [
+      -0.555,
+      3.0486,
+      7.9794
+    ],
+    "longitud_real_3D": 1.9925
+  },
+  {
+    "id": "B-122",
+    "nombre": "Riel Canal Limahoya C2 Este (lado C1)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.3799,
+      4.7007,
+      4.03
+    ],
+    "p2(x,y,z)": [
+      6.8349,
+      3.4581,
+      7.2442
+    ],
+    "longitud_real_3D": 4.8798
+  },
+  {
+    "id": "B-123",
+    "nombre": "Riel Canal Limahoya C3 Oeste (lado C1)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.61,
+      4.1219,
+      5.5272
+    ],
+    "p2(x,y,z)": [
+      6.893,
+      3.4581,
+      7.2442
+    ],
+    "longitud_real_3D": 2.5173
+  },
+  {
+    "id": "B-124",
+    "nombre": "Riel Canal Limahoya C3 Este (lado C1)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.66,
+      4.1025,
+      5.5772
+    ],
+    "p2(x,y,z)": [
+      9.575,
+      3.7488,
+      6.4922
+    ],
+    "longitud_real_3D": 1.3415
+  },
+  {
+    "id": "B-125",
+    "nombre": "Riel Canal Limahoya C2 Oeste (lado C2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.815,
+      4.7063,
+      4.3432
+    ],
+    "p2(x,y,z)": [
+      -0.555,
+      3.0505,
+      8.6262
+    ],
+    "longitud_real_3D": 5.6959
+  },
+  {
+    "id": "B-126",
+    "nombre": "Riel Canal Limahoya C2 Este (lado C2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.035,
+      4.7187,
+      4.2555
+    ],
+    "p2(x,y,z)": [
+      6.625,
+      3.4276,
+      7.5952
+    ],
+    "longitud_real_3D": 5.0704
+  },
+  {
+    "id": "B-127",
+    "nombre": "Riel Canal Limahoya C3 Oeste (lado C3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.5,
+      3.97,
+      6.2028
+    ],
+    "p2(x,y,z)": [
+      7.115,
+      3.4346,
+      7.5878
+    ],
+    "longitud_real_3D": 2.0306
+  },
+  {
+    "id": "B-128",
+    "nombre": "Riel Canal Limahoya C3 Este (lado C3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.72,
+      3.97,
+      6.2028
+    ],
+    "p2(x,y,z)": [
+      10.305,
+      3.3572,
+      7.7878
+    ],
+    "longitud_real_3D": 2.3238
+  },
+  {
+    "id": "B-129",
+    "nombre": "Correa Horizontal C1 Posterior z=-0.60 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0267,
+      -0.6
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.0267,
+      -0.6
+    ],
+    "longitud_real_3D": 4.03
+  },
+  {
+    "id": "B-130",
+    "nombre": "Correa Horizontal C1 Posterior z=-0.60 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.0267,
+      -0.6
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.0267,
+      -0.6
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-131",
+    "nombre": "Correa Horizontal C1 Posterior z=-0.60 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.0267,
+      -0.6
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      3.0267,
+      -0.6
+    ],
+    "longitud_real_3D": 4.03
+  },
+  {
+    "id": "B-132",
+    "nombre": "Correa Horizontal C1 Posterior z=0.13 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.198,
+      3.3089,
+      0.13
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.3089,
+      0.13
+    ],
+    "longitud_real_3D": 3.232
+  },
+  {
+    "id": "B-133",
+    "nombre": "Correa Horizontal C1 Posterior z=0.13 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.3089,
+      0.13
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.3089,
+      0.13
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-134",
+    "nombre": "Correa Horizontal C1 Posterior z=0.13 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.3089,
+      0.13
+    ],
+    "p2(x,y,z)": [
+      10.102,
+      3.3089,
+      0.13
+    ],
+    "longitud_real_3D": 3.232
+  },
+  {
+    "id": "B-135",
+    "nombre": "Correa Horizontal C1 Posterior z=0.86 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.5911,
+      0.86
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.5911,
+      0.86
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-136",
+    "nombre": "Correa Horizontal C1 Posterior z=0.86 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.5911,
+      0.86
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.5911,
+      0.86
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-137",
+    "nombre": "Correa Horizontal C1 Posterior z=0.86 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.5911,
+      0.86
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.5911,
+      0.86
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-138",
+    "nombre": "Correa Horizontal C1 Posterior z=1.59 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      3.8733,
+      1.59
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.8733,
+      1.59
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-139",
+    "nombre": "Correa Horizontal C1 Posterior z=1.59 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.8733,
+      1.59
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      3.8733,
+      1.59
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-140",
+    "nombre": "Correa Horizontal C1 Posterior z=1.59 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      3.8733,
+      1.59
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.8733,
+      1.59
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-141",
+    "nombre": "Correa Horizontal C1 Posterior z=2.32 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.1556,
+      2.32
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      4.1556,
+      2.32
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-142",
+    "nombre": "Correa Horizontal C1 Posterior z=2.32 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      4.1556,
+      2.32
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.1556,
+      2.32
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-143",
+    "nombre": "Correa Horizontal C1 Posterior z=2.32 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.1556,
+      2.32
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.1556,
+      2.32
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-144",
+    "nombre": "Correa Horizontal C1 Posterior z=3.05 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.4378,
+      3.05
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      4.4378,
+      3.05
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-145",
+    "nombre": "Correa Horizontal C1 Posterior z=3.05 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      4.4378,
+      3.05
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.4378,
+      3.05
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-146",
+    "nombre": "Correa Horizontal C1 Posterior z=3.05 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.4378,
+      3.05
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.4378,
+      3.05
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-147",
+    "nombre": "Correa Horizontal C1 Posterior z=3.78 (apoyo tr.1/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.72,
+      3.78
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      4.72,
+      3.78
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-148",
+    "nombre": "Correa Horizontal C1 Posterior z=3.78 (apoyo tr.2/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      4.72,
+      3.78
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.72,
+      3.78
+    ],
+    "longitud_real_3D": 3.44
+  },
+  {
+    "id": "B-149",
+    "nombre": "Correa Horizontal C1 Posterior z=3.78 (apoyo tr.3/3)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.72,
+      3.78
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.72,
+      3.78
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-150",
+    "nombre": "Correa Horizontal Holandés Oeste x=-0.60 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0267,
+      -0.535
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      3.0267,
+      3.88
+    ],
+    "longitud_real_3D": 4.415
+  },
+  {
+    "id": "B-151",
+    "nombre": "Correa Horizontal Holandés Oeste x=-0.60 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0267,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      3.0267,
+      8.23
+    ],
+    "longitud_real_3D": 4.35
+  },
+  {
+    "id": "B-152",
+    "nombre": "Correa Horizontal Holandés Oeste x=0.01 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.0125,
+      3.2635,
+      0.0805
+    ],
+    "p2(x,y,z)": [
+      0.0125,
+      3.2931,
+      3.88
+    ],
+    "longitud_real_3D": 3.7996
+  },
+  {
+    "id": "B-153",
+    "nombre": "Correa Horizontal Holandés Oeste x=0.01 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.0125,
+      3.2931,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      0.0125,
+      3.324,
+      7.1901
+    ],
+    "longitud_real_3D": 3.3103
+  },
+  {
+    "id": "B-154",
+    "nombre": "Correa Horizontal Holandés Oeste x=0.63",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.625,
+      3.5003,
+      0.693
+    ],
+    "p2(x,y,z)": [
+      0.625,
+      3.6204,
+      6.4117
+    ],
+    "longitud_real_3D": 5.7199
+  },
+  {
+    "id": "B-155",
+    "nombre": "Correa Horizontal Holandés Este x=10.90 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.9,
+      3.0267,
+      -0.535
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      3.0267,
+      3.88
+    ],
+    "longitud_real_3D": 4.415
+  },
+  {
+    "id": "B-156",
+    "nombre": "Correa Horizontal Holandés Este x=10.90 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.9,
+      3.0267,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      10.9,
+      3.0267,
+      8.295
+    ],
+    "longitud_real_3D": 4.415
+  },
+  {
+    "id": "B-157",
+    "nombre": "Correa Horizontal Holandés Este x=10.29 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.2875,
+      3.2635,
+      0.0805
+    ],
+    "p2(x,y,z)": [
+      10.2875,
+      3.2635,
+      3.88
+    ],
+    "longitud_real_3D": 3.7995
+  },
+  {
+    "id": "B-158",
+    "nombre": "Correa Horizontal Holandés Este x=10.29 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.2875,
+      3.2635,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      10.2875,
+      3.2635,
+      7.3725
+    ],
+    "longitud_real_3D": 3.4925
+  },
+  {
+    "id": "B-159",
+    "nombre": "Correa Horizontal Holandés Este x=9.67 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.675,
+      3.5003,
+      0.693
+    ],
+    "p2(x,y,z)": [
+      9.675,
+      3.5003,
+      3.88
+    ],
+    "longitud_real_3D": 3.187
+  },
+  {
+    "id": "B-160",
+    "nombre": "Correa Horizontal Holandés Este x=9.67 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.675,
+      3.5003,
+      3.88
+    ],
+    "p2(x,y,z)": [
+      9.675,
+      3.5003,
+      6.76
+    ],
+    "longitud_real_3D": 2.88
+  },
+  {
+    "id": "B-161",
+    "nombre": "Correa Horizontal C1 Delantero Oeste z=3.98",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.72,
+      3.98
+    ],
+    "p2(x,y,z)": [
+      2.5238,
+      4.72,
+      3.98
+    ],
+    "longitud_real_3D": 1.8238
+  },
+  {
+    "id": "B-162",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=3.98 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.3941,
+      4.72,
+      3.98
+    ],
+    "p2(x,y,z)": [
+      6.87,
+      4.72,
+      3.98
+    ],
+    "longitud_real_3D": 3.4759
+  },
+  {
+    "id": "B-163",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=3.98 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.87,
+      4.72,
+      3.98
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.72,
+      3.98
+    ],
+    "longitud_real_3D": 2.73
+  },
+  {
+    "id": "B-164",
+    "nombre": "Correa Horizontal C1 Delantero Oeste z=4.62",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.4726,
+      4.62
+    ],
+    "p2(x,y,z)": [
+      2.0203,
+      4.4726,
+      4.62
+    ],
+    "longitud_real_3D": 1.3203
+  },
+  {
+    "id": "B-165",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=4.62",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.0821,
+      4.4726,
+      4.62
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.4726,
+      4.62
+    ],
+    "longitud_real_3D": 5.5179
+  },
+  {
+    "id": "B-166",
+    "nombre": "Correa Horizontal C1 Delantero Oeste z=5.26",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.7,
+      4.2252,
+      5.26
+    ],
+    "p2(x,y,z)": [
+      1.5167,
+      4.2252,
+      5.26
+    ],
+    "longitud_real_3D": 0.8167
+  },
+  {
+    "id": "B-167",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=5.26",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.77,
+      4.2252,
+      5.26
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      4.2252,
+      5.26
+    ],
+    "longitud_real_3D": 4.83
+  },
+  {
+    "id": "B-168",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=5.90",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.458,
+      3.9777,
+      5.9
+    ],
+    "p2(x,y,z)": [
+      8.1692,
+      3.9777,
+      5.9
+    ],
+    "longitud_real_3D": 2.7112
+  },
+  {
+    "id": "B-169",
+    "nombre": "Correa Horizontal C1 Delantero Este z=5.90",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.0508,
+      3.9777,
+      5.9
+    ],
+    "p2(x,y,z)": [
+      9.6,
+      3.9777,
+      5.9
+    ],
+    "longitud_real_3D": 0.5492
+  },
+  {
+    "id": "B-170",
+    "nombre": "Correa Horizontal C1 Delantero Centro z=6.54",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.1459,
+      3.7303,
+      6.54
+    ],
+    "p2(x,y,z)": [
+      7.5292,
+      3.7303,
+      6.54
+    ],
+    "longitud_real_3D": 1.3832
+  },
+  {
+    "id": "B-171",
+    "nombre": "Correa Horizontal C2 Oeste x=-0.60",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0284,
+      8.415
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      3.0284,
+      11.63
+    ],
+    "longitud_real_3D": 3.215
+  },
+  {
+    "id": "B-172",
+    "nombre": "Correa Horizontal C2 Oeste x=0.09",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.092,
+      3.3684,
+      7.872
+    ],
+    "p2(x,y,z)": [
+      0.092,
+      3.3684,
+      11.63
+    ],
+    "longitud_real_3D": 3.758
+  },
+  {
+    "id": "B-173",
+    "nombre": "Correa Horizontal C2 Oeste x=0.78",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.784,
+      3.7084,
+      6.9925
+    ],
+    "p2(x,y,z)": [
+      0.784,
+      3.7084,
+      11.63
+    ],
+    "longitud_real_3D": 4.6375
+  },
+  {
+    "id": "B-174",
+    "nombre": "Correa Horizontal C2 Oeste x=1.48",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.476,
+      4.0484,
+      6.113
+    ],
+    "p2(x,y,z)": [
+      1.476,
+      4.0484,
+      11.63
+    ],
+    "longitud_real_3D": 5.517
+  },
+  {
+    "id": "B-175",
+    "nombre": "Correa Horizontal C2 Oeste x=2.17 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.168,
+      4.3884,
+      5.2335
+    ],
+    "p2(x,y,z)": [
+      2.168,
+      4.3884,
+      7.76
+    ],
+    "longitud_real_3D": 2.5265
+  },
+  {
+    "id": "B-176",
+    "nombre": "Correa Horizontal C2 Oeste x=2.17 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.168,
+      4.3884,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.168,
+      4.3884,
+      11.63
+    ],
+    "longitud_real_3D": 3.87
+  },
+  {
+    "id": "B-177",
+    "nombre": "Correa Horizontal C2 Oeste x=2.86 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.86,
+      4.7284,
+      4.354
+    ],
+    "p2(x,y,z)": [
+      2.86,
+      4.7284,
+      7.76
+    ],
+    "longitud_real_3D": 3.406
+  },
+  {
+    "id": "B-178",
+    "nombre": "Correa Horizontal C2 Oeste x=2.86 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.86,
+      4.7284,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.86,
+      4.7284,
+      11.63
+    ],
+    "longitud_real_3D": 3.87
+  },
+  {
+    "id": "B-179",
+    "nombre": "Correa Horizontal C2 Este x=5.93",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.934,
+      3.6761,
+      7.0204
+    ],
+    "p2(x,y,z)": [
+      5.934,
+      3.6761,
+      11.63
+    ],
+    "longitud_real_3D": 4.6096
+  },
+  {
+    "id": "B-180",
+    "nombre": "Correa Horizontal C2 Este x=5.20",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.198,
+      3.9408,
+      6.3357
+    ],
+    "p2(x,y,z)": [
+      5.198,
+      3.9408,
+      11.63
+    ],
+    "longitud_real_3D": 5.2943
+  },
+  {
+    "id": "B-181",
+    "nombre": "Correa Horizontal C2 Este x=4.46",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.462,
+      4.2055,
+      5.651
+    ],
+    "p2(x,y,z)": [
+      4.462,
+      4.2055,
+      11.63
+    ],
+    "longitud_real_3D": 5.979
+  },
+  {
+    "id": "B-182",
+    "nombre": "Correa Horizontal C2 Este x=3.73 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.726,
+      4.4702,
+      4.9663
+    ],
+    "p2(x,y,z)": [
+      3.726,
+      4.4702,
+      7.76
+    ],
+    "longitud_real_3D": 2.7937
+  },
+  {
+    "id": "B-183",
+    "nombre": "Correa Horizontal C2 Este x=3.73 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.726,
+      4.4702,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      3.726,
+      4.4702,
+      11.63
+    ],
+    "longitud_real_3D": 3.87
+  },
+  {
+    "id": "B-184",
+    "nombre": "Correa Horizontal C2 Este x=2.99 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.99,
+      4.7349,
+      4.2816
+    ],
+    "p2(x,y,z)": [
+      2.99,
+      4.7349,
+      7.76
+    ],
+    "longitud_real_3D": 3.4784
+  },
+  {
+    "id": "B-185",
+    "nombre": "Correa Horizontal C2 Este x=2.99 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.99,
+      4.7349,
+      7.76
+    ],
+    "p2(x,y,z)": [
+      2.99,
+      4.7349,
+      11.63
+    ],
+    "longitud_real_3D": 3.87
+  },
+  {
+    "id": "B-186",
+    "nombre": "Correa Horizontal C3 Oeste x=7.81",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      7.81,
+      3.7032,
+      6.9478
+    ],
+    "p2(x,y,z)": [
+      7.81,
+      3.7032,
+      11.65
+    ],
+    "longitud_real_3D": 4.7022
+  },
+  {
+    "id": "B-187",
+    "nombre": "Correa Horizontal C3 Oeste x=8.55",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.55,
+      3.9893,
+      6.2078
+    ],
+    "p2(x,y,z)": [
+      8.55,
+      3.9893,
+      11.65
+    ],
+    "longitud_real_3D": 5.4422
+  },
+  {
+    "id": "B-188",
+    "nombre": "Correa Horizontal C3 Este x=10.35",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      10.35,
+      3.3398,
+      7.55
+    ],
+    "p2(x,y,z)": [
+      10.35,
+      3.3398,
+      11.65
+    ],
+    "longitud_real_3D": 4.1
+  },
+  {
+    "id": "B-189",
+    "nombre": "Correa Horizontal C3 Este x=9.79",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.79,
+      3.5563,
+      7.3278
+    ],
+    "p2(x,y,z)": [
+      9.79,
+      3.5563,
+      11.65
+    ],
+    "longitud_real_3D": 4.3222
+  },
+  {
+    "id": "B-190",
+    "nombre": "Correa Horizontal C3 Este x=9.23",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      9.23,
+      3.7728,
+      6.7678
+    ],
+    "p2(x,y,z)": [
+      9.23,
+      3.7728,
+      11.65
+    ],
+    "longitud_real_3D": 4.8822
+  },
+  {
+    "id": "B-191",
+    "nombre": "Correa Horizontal C3 Este x=8.67",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      8.67,
+      3.9893,
+      6.2078
+    ],
+    "p2(x,y,z)": [
+      8.67,
+      3.9893,
+      11.65
+    ],
+    "longitud_real_3D": 5.4422
+  },
+  {
+    "id": "B-192",
+    "nombre": "Correa Horizontal Porche 4A Oeste x=0.82",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.825,
+      3.5932,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      0.825,
+      3.5932,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-193",
+    "nombre": "Correa Horizontal Porche 4A Oeste x=1.50",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      1.5023,
+      3.97,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      1.5023,
+      3.97,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-194",
+    "nombre": "Correa Horizontal Porche 4A Oeste x=2.18",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.1797,
+      4.3469,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      2.1797,
+      4.3469,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-195",
+    "nombre": "Correa Horizontal Porche 4A Oeste x=2.86",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.857,
+      4.7237,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      2.857,
+      4.7237,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-196",
+    "nombre": "Correa Horizontal Porche 4A Este x=5.02",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.025,
+      3.5932,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      5.025,
+      3.5932,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-197",
+    "nombre": "Correa Horizontal Porche 4A Este x=4.35",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      4.3477,
+      3.97,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      4.3477,
+      3.97,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-198",
+    "nombre": "Correa Horizontal Porche 4A Este x=3.67",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.6703,
+      4.3469,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      3.6703,
+      4.3469,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-199",
+    "nombre": "Correa Horizontal Porche 4A Este x=2.99",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      2.993,
+      4.7237,
+      11.73
+    ],
+    "p2(x,y,z)": [
+      2.993,
+      4.7237,
+      13.65
+    ],
+    "longitud_real_3D": 1.92
+  },
+  {
+    "id": "B-200",
+    "nombre": "Correa Faldón Lateral Oeste Porche x=-0.60",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0267,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      -0.6,
+      3.0267,
+      14.935
+    ],
+    "longitud_real_3D": 3.195
+  },
+  {
+    "id": "B-201",
+    "nombre": "Correa Faldón Lateral Oeste Porche x=0.04",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.0375,
+      3.2732,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      0.0375,
+      3.2732,
+      14.2945
+    ],
+    "longitud_real_3D": 2.5545
+  },
+  {
+    "id": "B-202",
+    "nombre": "Correa Faldón Lateral Oeste Porche x=0.67",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.675,
+      3.5196,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      0.675,
+      3.5196,
+      13.657
+    ],
+    "longitud_real_3D": 1.917
+  },
+  {
+    "id": "B-203",
+    "nombre": "Correa Faldón Lateral Este Porche x=6.45",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      6.45,
+      3.0267,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      6.45,
+      3.0267,
+      14.935
+    ],
+    "longitud_real_3D": 3.195
+  },
+  {
+    "id": "B-204",
+    "nombre": "Correa Faldón Lateral Este Porche x=5.81",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.8125,
+      3.2732,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      5.8125,
+      3.2732,
+      14.2945
+    ],
+    "longitud_real_3D": 2.5545
+  },
+  {
+    "id": "B-205",
+    "nombre": "Correa Faldón Lateral Este Porche x=5.17",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      5.175,
+      3.5196,
+      11.74
+    ],
+    "p2(x,y,z)": [
+      5.175,
+      3.5196,
+      13.657
+    ],
+    "longitud_real_3D": 1.917
+  },
+  {
+    "id": "B-206",
+    "nombre": "Correa Faldón Frontal Porche z=15.00 (apoyo tr.1/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      -0.6,
+      3.0267,
+      15
+    ],
+    "p2(x,y,z)": [
+      3.43,
+      3.0267,
+      15
+    ],
+    "longitud_real_3D": 4.03
+  },
+  {
+    "id": "B-207",
+    "nombre": "Correa Faldón Frontal Porche z=15.00 (apoyo tr.2/2)",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      3.43,
+      3.0267,
+      15
+    ],
+    "p2(x,y,z)": [
+      6.45,
+      3.0267,
+      15
+    ],
+    "longitud_real_3D": 3.02
+  },
+  {
+    "id": "B-208",
+    "nombre": "Correa Faldón Frontal Porche z=14.37",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.103,
+      3.2722,
+      14.365
+    ],
+    "p2(x,y,z)": [
+      5.747,
+      3.2722,
+      14.365
+    ],
+    "longitud_real_3D": 5.644
+  },
+  {
+    "id": "B-209",
+    "nombre": "Correa Faldón Frontal Porche z=13.73",
+    "capa_color": "verde (#059669)",
+    "perfil": "80x40x2.0",
+    "p1(x,y,z)": [
+      0.738,
+      3.5177,
+      13.73
+    ],
+    "p2(x,y,z)": [
+      5.112,
+      3.5177,
+      13.73
+    ],
+    "longitud_real_3D": 4.374
+  }
+]

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visor Estructural 3D · Despiece y Construcción del Techo desde Atrás</title>
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/three/build/three.module.js",
+        "three/addons/": "/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="app">
+    <!-- Barra superior -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">BIM 3D</div>
+        <div>
+          <h1>Sistema de Despiece y Montaje del Techo</h1>
+          <p class="subtitle">Secuencia lógica desde atrás (Eje 1) hacia adelante (Eje 5) · 10.30 × 14.40 m</p>
+        </div>
+      </div>
+
+      <div class="topbar-groups">
+        <div class="pill-group" title="Modos de visualización">
+          <button id="mode-structure" class="pill-btn" data-view-mode="structure">Solo Estructura (E-05)</button>
+          <button id="mode-translucent" class="pill-btn" data-view-mode="translucent">Traslúcida (E-04)</button>
+          <button id="mode-complete" class="pill-btn active" data-view-mode="complete">Vista Completa</button>
+        </div>
+
+        <div class="pill-group" title="Vistas de cámara">
+          <button class="pill-btn cam-btn active" data-cam="back">Desde Atrás · Eje 1</button>
+          <button class="pill-btn cam-btn" data-cam="iso">Isométrica E-05</button>
+          <button class="pill-btn cam-btn" data-cam="top">Planta</button>
+          <button class="pill-btn cam-btn" data-cam="front">Frontal</button>
+          <button class="pill-btn cam-btn" data-cam="side">Lateral</button>
+        </div>
+
+        <button id="btn-open-gallery" class="gallery-btn">
+          <span>Carpeta de Imágenes</span>
+          <span id="img-count-badge" class="count-badge">10</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Área central -->
+    <main class="workspace">
+      <div id="viewport" class="viewport">
+        <div class="viewport-hud-top">
+          <span id="hud-direction" class="hud-chip">Vista inicial: Eje 1 (ATRÁS) → Eje 5 (FRENTE)</span>
+          <span class="hud-chip">Clic en cualquier pieza 3D para inspeccionar · Arrastrar para orbitar</span>
+        </div>
+      </div>
+
+      <!-- Panel Izquierdo: Separación y Capas -->
+      <aside class="panel panel-left">
+        <section class="card">
+          <div class="card-header">
+            <h2>Separar Estructura</h2>
+            <span id="explode-val" class="mono-val">0%</span>
+          </div>
+          <p class="hint">Separa vertical y radialmente cada cuerpo, cercha, correa y paño de teja para ver cómo encaja.</p>
+          <input id="explode-slider" type="range" min="0" max="100" value="0" />
+          <div class="btn-row">
+            <button id="btn-explode-toggle" class="btn btn-accent">Separar Techo</button>
+            <button id="btn-axes-toggle" class="btn btn-ghost active">Ejes A–D / 1–5</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2>Opacidad de Cubierta</h2>
+            <span id="opacity-val" class="mono-val">100%</span>
+          </div>
+          <input id="opacity-slider" type="range" min="0" max="100" value="100" />
+        </section>
+
+        <section class="card layers-card">
+          <div class="card-header">
+            <h2>Capas Estructurales</h2>
+            <button id="btn-all-layers" class="link-btn">Todas</button>
+          </div>
+          <div id="layers-list" class="layers-list"></div>
+        </section>
+      </aside>
+
+      <!-- Panel Derecho: Explicación Paso a Paso -->
+      <aside class="panel panel-right">
+        <div class="inspector-top">
+          <div class="step-badges">
+            <span id="phase-badge" class="phase-badge">FASE 0</span>
+            <span id="step-counter" class="step-counter">Pieza 1 / 47</span>
+          </div>
+          <h2 id="step-title">Cargando...</h2>
+          <div id="step-axes" class="meta-line"></div>
+          <div id="step-material" class="meta-line"></div>
+        </div>
+
+        <div class="inspector-scroll">
+          <div class="info-block">
+            <h3>Qué se coloca en este paso</h3>
+            <p id="step-what"></p>
+          </div>
+
+          <div class="info-block highlight-block">
+            <h3>Lógica estructural (Construcción desde atrás)</h3>
+            <p id="step-why"></p>
+          </div>
+
+          <div class="info-block">
+            <h3>Verificación en obra</h3>
+            <p id="step-check"></p>
+          </div>
+
+          <div class="info-block">
+            <h3>Planos y fotos de referencia del paso</h3>
+            <div id="step-thumbs" class="thumbs-grid"></div>
+          </div>
+
+          <div class="info-block">
+            <h3>Índice de Fases (Atrás → Frente)</h3>
+            <div id="phases-nav" class="phases-nav"></div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Barra inferior de reproducción -->
+    <footer class="timeline-bar">
+      <div class="mode-switch">
+        <button id="granularity-piece" class="seg-btn active">Una a Una (Piezas)</button>
+        <button id="granularity-phase" class="seg-btn">Por Fase (12 Fases)</button>
+      </div>
+
+      <div class="playback-controls">
+        <button id="btn-reset" class="ctrl-btn" title="Reiniciar al Eje 1">⏮ Inicio</button>
+        <button id="btn-prev" class="ctrl-btn" title="Paso anterior">◀ Anterior</button>
+        <button id="btn-play" class="ctrl-btn primary" title="Reproducir secuencia">▶ Reproducir</button>
+        <button id="btn-next" class="ctrl-btn" title="Siguiente paso">Siguiente ▶</button>
+        <button id="btn-finish" class="ctrl-btn" title="Mostrar techo completo">Completo ⏭</button>
+      </div>
+
+      <div class="scrubber-wrap">
+        <input id="step-scrubber" type="range" min="0" max="46" value="0" />
+        <div id="phase-ticks" class="phase-ticks"></div>
+      </div>
+
+      <div class="speed-box">
+        <label for="speed-select">Velocidad</label>
+        <select id="speed-select">
+          <option value="2400">0.5× Lento</option>
+          <option value="1400" selected>1× Normal</option>
+          <option value="750">2× Rápido</option>
+        </select>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal Galería de las 10 imágenes -->
+  <div id="gallery-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h2>Carpeta de Imágenes de Referencia</h2>
+          <p id="gallery-folder-path" class="subtitle"></p>
+        </div>
+        <button id="btn-close-gallery" class="ctrl-btn">✕ Cerrar</button>
+      </div>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </div>
+  </div>
+
+  <!-- Lightbox de imagen individual -->
+  <div id="lightbox-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 id="lightbox-title"></h2>
+          <p id="lightbox-desc" class="subtitle"></p>
+        </div>
+        <button id="btn-close-lightbox" class="ctrl-btn">✕ Cerrar</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" alt="Imagen de referencia" />
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

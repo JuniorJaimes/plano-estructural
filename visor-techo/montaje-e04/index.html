@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Plano E-05 · Estructura para Lámina Directa y Cómputo Real 6.00 m</title>
+  <link rel="stylesheet" href="./styles.css?v=e05-5" />
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "../node_modules/three/build/three.module.js",
+        "three/addons/": "../node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body class="theme-cad-e05">
+  <div id="app" class="cad-sheet-outer">
+    <div class="cad-sheet-frame">
+      <!-- ÁREA PRINCIPAL DEL PLANO CAD -->
+      <div id="viewport-wrap" class="cad-canvas-pane">
+        <canvas id="three-canvas"></canvas>
+
+        <!-- Cabecera Técnica Superior Izquierda (Plano E-05) -->
+        <header class="cad-header-overlay">
+          <h1 id="cad-title">ESTRUCTURA PARA LÁMINA DIRECTA - CUMBRERA 1.50 m</h1>
+          <p class="cad-subtitle">PERSPECTIVA AXONOMÉTRICA DEL PLANO DE EJES, COLUMNAS Y CORREAS HORIZONTALES</p>
+        </header>
+
+        <!-- Controles Planos CAD Superior Derecha -->
+        <div class="cad-toolbar-overlay">
+          <div class="cad-btn-group" role="group" aria-label="Vistas CAD">
+            <button class="cad-btn view-btn active" data-view="iso">Iso</button>
+            <button class="cad-btn view-btn" data-view="front">Frente</button>
+            <button class="cad-btn view-btn" data-view="top">Planta</button>
+            <button class="cad-btn view-btn" data-view="side">Lateral</button>
+          </div>
+
+          <button id="btn-toggle-final-roof" class="cad-btn final-roof-btn" title="Alternar cubierta final (Off / Fantasma / Sólido)">Techo Final: Off</button>
+
+          <button id="btn-top-click-build" class="cad-btn" title="Activar modo Armar con Clic tubo por tubo sobre las siluetas 3D">🔨 Armar con Clic</button>
+          <button id="btn-presentation-mode" class="cad-btn" title="Modo Explicación / Presentación: oculta el panel lateral para ver el armado guiado en pantalla grande">📺 Presentación</button>
+          <button id="btn-top-pdf" class="cad-btn cad-btn-primary" title="Descargar Memoria y Pasos en PDF">📄 PDF</button>
+          <button id="btn-top-video" class="cad-btn" title="Grabar y descargar Video del montaje 3D">🎬 Video</button>
+
+          <div class="tools-menu-wrap">
+            <button id="btn-tools-menu" class="cad-btn" title="Parámetros, Plan de Cortes, CSV, PDF y Video">⚙ Parámetros</button>
+            <div id="tools-popover" class="tools-popover hidden">
+              <div class="popover-section">
+                <div class="card-header" style="margin-bottom:2px;">
+                  <h2>Parámetros de Obra</h2>
+                  <span id="slope-badge" class="mono-val">38.7%</span>
+                </div>
+                <label class="param-label">
+                  <span>Cumbrera ΔH</span>
+                  <strong id="delta-h-val">1.50 m (+4.72 m)</strong>
+                </label>
+                <input id="delta-h-slider" type="range" min="0.90" max="2.50" step="0.05" value="1.50" />
+                <label class="param-label" style="margin-top:4px;">
+                  <span>Correas Verdes</span>
+                  <strong id="rafter-spacing-val">0.85 m</strong>
+                </label>
+                <input id="rafter-spacing-slider" type="range" min="0.50" max="0.90" step="0.05" value="0.85" />
+                <div class="roof-type-row">
+                  <span>Lámina:</span>
+                  <div class="pill-group">
+                    <button class="pill-btn roof-type-btn active" data-roof-type="metalica">Cal. 26</button>
+                    <button class="pill-btn roof-type-btn" data-roof-type="termoacustica">Termoac.</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="popover-section">
+                <div class="popover-actions-grid">
+                  <button id="btn-open-engineering" class="eng-btn">📊 Memoria / FFD</button>
+                  <button id="btn-open-cuts-csv" class="tool-btn">⬇ Lista Cortes CSV</button>
+                  <button id="btn-download-pdf" class="export-btn">📄 Plano PDF</button>
+                  <button id="btn-open-video" class="export-btn">🎬 Video 720p</button>
+                  <button id="btn-axes-toggle" class="tool-btn active">📏 Cotas Ejes</button>
+                  <a href="../" class="nav-link-btn">← Web Anterior</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Leyenda Técnica Interactiva Izquierda (estilo Plano E-05) -->
+        <aside id="cad-left-legend" class="cad-left-legend" aria-label="Leyenda de capas">
+          <button class="cad-legend-item active" data-cad-layer="azul" title="Clic para mostrar/ocultar capa Azul">
+            <span class="cad-swatch" style="background:#1D4ED8"></span>
+            <span class="cad-legend-text">
+              <strong>PERÍMETRO Y LIMAHOYAS 10×10 cm</strong>
+              <small>(BARRAS 6 m · CALIBRE 2.25 mm)</small>
+            </span>
+          </button>
+          <button class="cad-legend-item active" data-cad-layer="naranja" title="Clic para mostrar/ocultar capa Naranja">
+            <span class="cad-swatch" style="background:#EA580C"></span>
+            <span class="cad-legend-text">
+              <strong>CERCHAS Y CANES 80×40 (DE CANTO)</strong>
+              <small>SOLO COLUMNAS / ALERO 0.60 m · CAL. 2.0 mm</small>
+            </span>
+          </button>
+          <button class="cad-legend-item active" data-cad-layer="verde" title="Clic para mostrar/ocultar capa Verde">
+            <span class="cad-swatch" style="background:#059669"></span>
+            <span class="cad-legend-text">
+              <strong>CORREAS HORIZONTALES 80×40 mm</strong>
+              <small id="cad-rafter-callout">SOBRE CERCHAS (@ 0.85 m · CAL. 2.0 mm)</small>
+            </span>
+          </button>
+          <button class="cad-legend-item active" data-cad-layer="base" title="Clic para mostrar/ocultar columnas de concreto">
+            <span class="cad-swatch" style="background:#94a3b8"></span>
+            <span class="cad-legend-text">
+              <strong>COLUMNAS DE CONCRETO C1</strong>
+              <small>(19 UDS · 25×25 cm · H = 3.00 m)</small>
+            </span>
+          </button>
+        </aside>
+
+        <!-- Cuadro Flotante DETALLE DE PERFILES (SVG Sección E-05) -->
+        <aside id="cad-detail-box" class="cad-detail-box">
+          <div class="cad-detail-head">
+            <span>DETALLE DE PERFILES</span>
+            <button id="btn-toggle-detail" class="cad-mini-btn" title="Plegar/desplegar detalle">−</button>
+          </div>
+          <div id="cad-detail-body" class="cad-detail-body">
+            <svg viewBox="0 0 235 162" style="width:100%;height:auto;display:block;" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Detalle apilado de perfiles estructurales para lámina directa">
+              <!-- Cotas superior izquierda 4 cm y 8 cm -->
+              <line x1="36" y1="10" x2="54" y2="10" stroke="#0f172a" stroke-width="1" />
+              <line x1="36" y1="7" x2="36" y2="16" stroke="#0f172a" stroke-width="0.9" />
+              <line x1="54" y1="7" x2="54" y2="16" stroke="#0f172a" stroke-width="0.9" />
+              <text x="45" y="7" text-anchor="middle" font-size="8" font-weight="700" fill="#0f172a">4 cm</text>
+
+              <line x1="25" y1="18" x2="25" y2="50" stroke="#0f172a" stroke-width="1" />
+              <line x1="22" y1="18" x2="31" y2="18" stroke="#0f172a" stroke-width="0.9" />
+              <line x1="22" y1="50" x2="31" y2="50" stroke="#0f172a" stroke-width="0.9" />
+              <text x="20" y="34" text-anchor="middle" font-size="8" font-weight="700" fill="#0f172a" transform="rotate(-90 20 34)">8 cm</text>
+
+              <!-- Correa verde horizontal 80x40 mm de canto -->
+              <rect x="36" y="18" width="18" height="32" fill="#059669" stroke="#0f172a" stroke-width="1.3" />
+              <rect x="39" y="21" width="12" height="26" fill="#ffffff" stroke="#0f172a" stroke-width="1" />
+              <line x1="54" y1="28" x2="78" y2="22" stroke="#0f172a" stroke-width="0.9" />
+              <text x="81" y="22" font-size="8.0" font-weight="800" fill="#0f172a">CORREA HORIZ. 80×40</text>
+              <text x="81" y="31" font-size="7.4" font-weight="700" fill="#0f172a">(DE CANTO @ ≤0.85 m)</text>
+              <text x="81" y="40" font-size="6.8" fill="#334155">PARA LÁMINA DIRECTA</text>
+
+              <!-- Perfil naranja 80x40 mm de canto -->
+              <rect x="36" y="51" width="18" height="32" fill="#EA580C" stroke="#0f172a" stroke-width="1.3" />
+              <rect x="39" y="54" width="12" height="26" fill="#ffffff" stroke="#0f172a" stroke-width="1" />
+              <line x1="54" y1="66" x2="78" y2="63" stroke="#0f172a" stroke-width="0.9" />
+              <text x="81" y="61" font-size="8.0" font-weight="800" fill="#0f172a">CERCHA / CAN 80×40</text>
+              <text x="81" y="70" font-size="7.4" font-weight="700" fill="#0f172a">DE CANTO (2.0 mm)</text>
+              <text x="81" y="78" font-size="6.8" fill="#334155">(CARA-CONTRA-CARA)</text>
+
+              <!-- Viga perimetral azul 10x10 cm -->
+              <rect x="27" y="85" width="36" height="36" fill="#1D4ED8" stroke="#0f172a" stroke-width="1.4" />
+              <rect x="31" y="89" width="28" height="28" fill="#ffffff" stroke="#0f172a" stroke-width="1.1" />
+              <line x1="63" y1="101" x2="78" y2="99" stroke="#0f172a" stroke-width="0.9" />
+              <text x="81" y="99" font-size="8.0" font-weight="800" fill="#0f172a">ANILLO / LIMAHOYA</text>
+              <text x="81" y="108" font-size="7.6" font-weight="700" fill="#0f172a">10×10 cm (TOP +3.13 m)</text>
+
+              <!-- Placa base 200x200 y Columna concreto C1 25x25 cm -->
+              <rect x="24" y="121" width="42" height="5" fill="#334155" stroke="#0f172a" stroke-width="1" />
+              <rect x="19" y="126" width="52" height="32" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.4" />
+              <line x1="71" y1="138" x2="78" y2="138" stroke="#0f172a" stroke-width="0.9" />
+              <text x="81" y="136" font-size="7.8" font-weight="800" fill="#0f172a">PLACA 200×200×9.5</text>
+              <text x="81" y="145" font-size="7.4" font-weight="700" fill="#0f172a">COL. C1 25×25 (H=3.0m)</text>
+            </svg>
+          </div>
+        </aside>
+
+        <!-- Tarjeta persistente "TUBO ACTUAL" (visible durante el armado interactivo) -->
+        <section id="current-tube-card" class="current-tube-card hidden" aria-live="polite">
+          <div class="ctc-top">
+            <span id="ctc-step-badge" class="ctc-step-badge">Tubo 0 de 209</span>
+            <span id="ctc-stage-label" class="ctc-stage-label">Etapa 1: Marco azul sobre columnas</span>
+            <button id="btn-ctc-collapse" class="ctc-collapse-btn" title="Minimizar/expandir tarjeta">−</button>
+          </div>
+          <div id="ctc-body" class="ctc-body">
+            <div class="ctc-measure-row">
+              <strong id="ctc-length" class="ctc-length">—</strong>
+              <div class="ctc-profile-wrap">
+                <span id="ctc-color-dot" class="ctc-color-dot"></span>
+                <span id="ctc-profile" class="ctc-profile">Listo para empezar</span>
+              </div>
+            </div>
+            <div id="ctc-where" class="ctc-where">Pulsa "+1 Siguiente Tubo" o toca una silueta 3D</div>
+            <div id="ctc-pile" class="ctc-pile">Montón M1 · Barra #1</div>
+            <p id="ctc-action" class="ctc-action">Se coloca el primer tubo sobre las columnas traseras y se suelda a nivel.</p>
+          </div>
+        </section>
+
+        <!-- HUD interactivo inferior del Taller / Armado con Clic -->
+        <div id="hud-workshop-bar" class="hud-workshop-bar hidden">
+          <div id="hud-stage-pill" class="hud-chip">Etapa 1 · Base 19 Columnas C1</div>
+          <div id="hud-instruction-pill" class="hud-chip hud-action-chip">Haz clic sobre una silueta 3D iluminada o pulsa +1 Siguiente Tubo</div>
+          <div class="hud-action-group">
+            <button id="btn-hud-next-tube" class="cad-btn cad-btn-clickbuild">+1 Siguiente Tubo</button>
+            <button id="btn-hud-undo" class="cad-btn">↩ Deshacer</button>
+            <button id="btn-hud-stage" class="cad-btn">⚡ Completar Etapa</button>
+            <button id="btn-hud-reset" class="cad-btn">🗑 Vaciar</button>
+          </div>
+        </div>
+        <div id="valley-slope-alert" class="valley-alert hidden"></div>
+        <div id="drag-cursor-pill" class="drag-cursor-pill hidden"></div>
+        <div id="builder-toast" class="builder-toast hidden"></div>
+      </div>
+
+      <!-- FRANJA DERECHA TÉCNICA CAD + CAJETÍN E-05 -->
+      <aside id="cad-right-strip" class="cad-right-strip">
+        <div class="cad-strip-tabs">
+          <button id="tab-bom" class="cad-tab active">CÓMPUTO REAL 6 m</button>
+          <button id="tab-workshop" class="cad-tab">TALLER 1 A 1</button>
+        </div>
+
+        <!-- PESTAÑA 1: CÓMPUTO AUDITADO POR COLOR Y CALIBRE (OBRA REAL) -->
+        <section id="panel-bom" class="cad-strip-body">
+          <div class="bom-card">
+            <div class="bom-head">
+              <h2>1. Suma Total por Color y Calibre</h2>
+              <span id="bom-total-pieces-badge" class="bom-badge">0 tubos</span>
+            </div>
+            <p class="bom-note">Longitud neta exacta ∑L en coordenadas 3D reales. Clic para ver zonas.</p>
+            <div id="bom-color-table" class="bom-color-list"></div>
+          </div>
+
+          <div class="bom-card">
+            <div class="bom-head">
+              <h2>2. Compra Real por Calibre (Barras 6.00 m)</h2>
+              <span id="bom-total-bars-badge" class="bom-badge bom-badge-accent">0 barras</span>
+            </div>
+            <p class="bom-note">Agrupa colores del mismo calibre (Naranja + Verde en 80×40) con disco de corte de 5 mm.</p>
+            <div id="bom-profile-table" class="bom-profile-list"></div>
+          </div>
+
+          <div class="bom-card">
+            <div class="bom-head">
+              <h2>3. Auditoría y Pedido de Obra</h2>
+              <span id="bom-audit-badge" class="bom-badge bom-badge-ok">✓ Verificado</span>
+            </div>
+            <div id="bom-audit-box" class="bom-audit-box">Calculando...</div>
+            <div class="bom-actions-row">
+              <button id="btn-bom-cuts" class="cad-btn">📋 Plan Cortes</button>
+              <button id="btn-bom-csv" class="cad-btn">⬇ CSV</button>
+              <button id="btn-bom-pdf" class="cad-btn cad-btn-primary">📄 Descargar PDF</button>
+              <button id="btn-bom-video" class="cad-btn">🎬 Descargar Video</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- PESTAÑA 2: TALLER DE CORTE 6.00 m Y ARMADO 1 A 1 -->
+        <section id="panel-workshop" class="cad-strip-body hidden">
+          <div id="builder-tray" class="card builder-tray">
+            <div class="dock-progress-head">
+              <strong id="workshop-progress-text">E1 Anillo Azul · 0/0 tubos</strong>
+              <span id="progress-pct" class="mono-val">0%</span>
+            </div>
+            <div class="progress-track" style="margin-top:5px;">
+              <div id="progress-bar-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <div class="builder-mode-row" style="margin-top:4px;">
+              <span id="progress-count" class="hint" style="margin:0;">Base 19 col. lista</span>
+              <div class="pill-group">
+                <button id="builder-mode-guided" class="pill-btn active">Guiado</button>
+                <button id="builder-mode-free" class="pill-btn">Libre</button>
+              </div>
+            </div>
+
+            <div class="builder-mode-row" style="margin-top:5px;">
+              <span>Armado:</span>
+              <div class="pill-group">
+                <button id="btn-click-mode-on" class="pill-btn active" title="Clic directo en silueta 3D corta automáticamente de 6.00 m y monta el tubo">🖱 Clic Directo</button>
+                <button id="btn-click-mode-off" class="pill-btn" title="Cortar manualmente en sierra y arrastrar pieza">✂ Sierra Manual</button>
+              </div>
+            </div>
+
+            <button id="btn-click-next-tube" class="btn btn-click-next" style="width:100%;margin-top:6px;">🖱 +1 Siguiente Tubo (Clic)</button>
+
+            <div class="workshop-block">
+              <div class="saw-profile-tabs" id="saw-profile-tabs">
+                <button class="saw-tab active" data-profile="100x100x2.25"><span class="swatch sw-azul"></span>100×100</button>
+                <button class="saw-tab" data-profile="80x40x2.0"><span class="swatch sw-naranja"></span>80×40</button>
+              </div>
+
+              <div class="saw-bar-select-row">
+                <select id="saw-bar-select"></select>
+                <button id="btn-saw-new-bar" class="btn" title="Abrir barra nueva de 6.00 m">+6m</button>
+              </div>
+
+              <div class="saw-ruler-wrap">
+                <div id="saw-ruler-bar" class="saw-ruler-bar"></div>
+                <div id="saw-ruler-info" class="hint" style="margin:3px 0 0;">6.00 m libres</div>
+              </div>
+
+              <div class="saw-length-row">
+                <label for="saw-length-input">Medida:</label>
+                <input id="saw-length-input" type="number" min="0.10" max="6.00" step="0.01" value="3.43" />
+                <button id="btn-cut-one" class="btn btn-accent">✂ ×1</button>
+                <button id="btn-cut-five" class="btn">×5</button>
+              </div>
+              <input id="saw-length-slider" type="range" min="0.10" max="6.00" step="0.01" value="3.43" />
+
+              <div id="saw-pending-chips" class="saw-pending-chips" style="margin-top:4px;"></div>
+            </div>
+
+            <div class="workshop-block">
+              <div class="card-header" style="margin-bottom:4px;">
+                <h2>Tubos Cortados (1 a 1)</h2>
+                <span id="workshop-cuts-count" class="mono-val">0 uds</span>
+              </div>
+              <div id="workshop-cut-tray" class="workshop-cut-tray"></div>
+            </div>
+
+            <div class="builder-actions-grid">
+              <button id="btn-builder-undo" class="btn">↩ Deshacer</button>
+              <button id="btn-builder-reset" class="btn">🗑 Vaciar</button>
+              <button id="btn-auto-mount-cuts" class="btn btn-accent">⚡ Montar</button>
+              <button id="btn-builder-stage" class="btn btn-accent">⚡ Auto-Etapa</button>
+            </div>
+
+            <div class="workshop-block" style="margin-top:6px;">
+              <div class="card-header" style="margin-bottom:4px;">
+                <h2>Retazos y Cubierta E5</h2>
+                <span id="workshop-remnants-info" class="mono-val">0 ret.</span>
+              </div>
+              <div id="workshop-remnants-list" class="workshop-remnants-list"></div>
+              <div id="workshop-finish-toggles" class="workshop-finish-toggles"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- CAJETÍN TÉCNICO INFERIOR (IDÉNTICO AL PLANO E-05) -->
+        <footer class="cad-titleblock">
+          <div class="tb-cell">
+            <span class="tb-label">PROYECTO:</span>
+            <strong class="tb-val">PLANO ESTRUCTURAL DE CUBIERTA</strong>
+          </div>
+          <div class="tb-cell">
+            <span class="tb-label">VISTA:</span>
+            <strong class="tb-val" id="tb-view-name">ISOMÉTRICA 3D (ESTRUCTURA OPTIMIZADA)</strong>
+          </div>
+          <div class="tb-bottom-row">
+            <div class="tb-meta-col">
+              <div><span class="tb-label">UNIDADES:</span> <strong>METROS (m)</strong></div>
+              <div><span class="tb-label">ESCALA:</span> <strong>INDICADA</strong></div>
+            </div>
+            <div class="tb-sheet-col">
+              <span class="tb-label">PLANO N°:</span>
+              <strong class="tb-sheet-num">E-05</strong>
+            </div>
+          </div>
+        </footer>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Modal Ingeniería, Cómputo FFD 6.00 m, Plan de Cortes, Capacidad y 4 Paradas -->
+  <div id="engineering-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="eng-dialog">
+      <div class="modal-head">
+        <div>
+          <h2>Cómputo Auditado (Barras 6.00 m), Plan de Cortes y Memoria de Obra</h2>
+          <p id="eng-modal-subtitle" class="subtitle">Suma exacta por color y calibre desde coordenadas 3D · +3% placas/soldadura · +8% lámina directa</p>
+        </div>
+        <div class="modal-head-actions">
+          <button id="btn-eng-download-csv" class="eng-btn">⬇ Lista Cortes CSV</button>
+          <button id="btn-eng-download-pdf" class="export-btn">📄 Memoria PDF</button>
+          <button id="btn-close-engineering" class="ctrl-btn">✕ Cerrar</button>
+        </div>
+      </div>
+
+      <div class="eng-tabs">
+        <button class="eng-tab active" data-eng-tab="ffd">1. Cómputo Color y Calibre (6 m)</button>
+        <button class="eng-tab" data-eng-tab="cuts">2. Plan de Cortes Herrero</button>
+        <button class="eng-tab" data-eng-tab="capacity">3. Capacidad (Lámina Directa)</button>
+        <button class="eng-tab" data-eng-tab="details">4. Detalles de Obra y 4 Paradas</button>
+      </div>
+
+      <div class="eng-body">
+        <div id="eng-tab-ffd" class="eng-panel active"></div>
+        <div id="eng-tab-cuts" class="eng-panel"></div>
+        <div id="eng-tab-capacity" class="eng-panel"></div>
+        <div id="eng-tab-details" class="eng-panel"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal Exportación PDF y Video HD -->
+  <div id="export-modal" class="modal hidden">
+    <div class="modal-backdrop"></div>
+    <div class="export-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 id="export-modal-title">Exportar Montaje E-05</h2>
+          <p id="export-modal-subtitle" class="subtitle"></p>
+        </div>
+        <button id="btn-close-export" class="ctrl-btn">✕ Cerrar</button>
+      </div>
+
+      <div class="export-body">
+        <div id="export-pdf-panel" class="hidden">
+          <div class="export-status-box">
+            <p id="pdf-status-text" class="export-status-text">Preparando capturas 3D...</p>
+            <div class="progress-track">
+              <div id="pdf-progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p id="pdf-file-meta" class="hint"></p>
+          </div>
+          <div class="export-actions">
+            <button id="btn-pdf-redownload" class="ctrl-btn primary hidden">⬇ Descargar PDF nuevamente</button>
+          </div>
+        </div>
+
+        <div id="export-video-panel" class="hidden">
+          <div class="video-config-row">
+            <label for="video-speed-select">Duración del video (22 pasos):</label>
+            <select id="video-speed-select">
+              <option value="950" selected>Estándar (~23 s · 950 ms/paso)</option>
+              <option value="1600">Detallado (~37 s · 1,600 ms/paso)</option>
+            </select>
+            <button id="btn-video-start" class="ctrl-btn primary">🎬 Iniciar Grabación HD (720p)</button>
+            <button id="btn-video-cancel" class="ctrl-btn hidden">⏹ Cancelar</button>
+          </div>
+
+          <div class="export-status-box">
+            <p id="video-status-text" class="export-status-text">Listo para grabar el montaje optimizado de 4 capas en 1280×720 a 30 fps.</p>
+            <div class="progress-track">
+              <div id="video-progress-fill" class="progress-fill" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div id="video-preview-wrap" class="video-preview-wrap hidden">
+            <video id="video-preview" controls playsinline></video>
+            <div class="export-actions">
+              <a id="btn-video-save" class="ctrl-btn primary" download="montaje-techo-E05.webm">⬇ Guardar Video</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js?v=e05-5"></script>
+</body>
+</html>

@@ -2,9 +2,9 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <title>Plano E-05 · Estructura para Lámina Directa y Cómputo Real 6.00 m</title>
-  <link rel="stylesheet" href="./styles.css?v=e05-5" />
+  <link rel="stylesheet" href="./styles.css?v=e05-6" />
   <script type="importmap">
   {
     "imports": {
@@ -41,6 +41,7 @@
 
           <button id="btn-top-click-build" class="cad-btn" title="Activar modo Armar con Clic tubo por tubo sobre las siluetas 3D">🔨 Armar con Clic</button>
           <button id="btn-presentation-mode" class="cad-btn" title="Modo Explicación / Presentación: oculta el panel lateral para ver el armado guiado en pantalla grande">📺 Presentación</button>
+          <button id="btn-mobile-panel" class="cad-btn mobile-only-btn" title="Abrir Cómputo Real 6 m y Taller 1 a 1">📊 Panel</button>
           <button id="btn-top-pdf" class="cad-btn cad-btn-primary" title="Descargar Memoria y Pasos en PDF">📄 PDF</button>
           <button id="btn-top-video" class="cad-btn" title="Grabar y descargar Video del montaje 3D">🎬 Video</button>
 
@@ -68,6 +69,18 @@
                     <button class="pill-btn roof-type-btn active" data-roof-type="metalica">Cal. 26</button>
                     <button class="pill-btn roof-type-btn" data-roof-type="termoacustica">Termoac.</button>
                   </div>
+                </div>
+              </div>
+
+              <div class="popover-section mobile-layers-section">
+                <div class="card-header" style="margin-bottom:2px;">
+                  <h2>Capas Visibles</h2>
+                </div>
+                <div class="popover-layers-grid">
+                  <button class="cad-btn layer-chip active" data-cad-layer="azul"><span class="swatch sw-azul"></span>Azul</button>
+                  <button class="cad-btn layer-chip active" data-cad-layer="naranja"><span class="swatch sw-naranja"></span>Naranja</button>
+                  <button class="cad-btn layer-chip active" data-cad-layer="verde"><span class="swatch sw-verde"></span>Verde</button>
+                  <button class="cad-btn layer-chip active" data-cad-layer="base"><span class="swatch" style="background:#94a3b8"></span>Base</button>
                 </div>
               </div>
 
@@ -206,8 +219,15 @@
         <div id="builder-toast" class="builder-toast hidden"></div>
       </div>
 
+      <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop hidden" aria-hidden="true"></div>
+
       <!-- FRANJA DERECHA TÉCNICA CAD + CAJETÍN E-05 -->
       <aside id="cad-right-strip" class="cad-right-strip">
+        <div class="mobile-drawer-head">
+          <span class="mobile-drawer-pill" aria-hidden="true"></span>
+          <span class="mobile-drawer-title">Cómputo Real 6 m y Taller</span>
+          <button id="btn-close-mobile-drawer" class="cad-btn" title="Cerrar panel">✕ Cerrar</button>
+        </div>
         <div class="cad-strip-tabs">
           <button id="tab-bom" class="cad-tab active">CÓMPUTO REAL 6 m</button>
           <button id="tab-workshop" class="cad-tab">TALLER 1 A 1</button>
@@ -441,6 +461,6 @@
     </div>
   </div>
 
-  <script type="module" src="./js/app.js?v=e05-5"></script>
+  <script type="module" src="./js/app.js?v=e05-6"></script>
 </body>
 </html>

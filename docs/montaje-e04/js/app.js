@@ -89,6 +89,7 @@ const state = {
   appMode: 'cad', // 'cad' | 'builder' | 'viewer'
   clickBuildMode: true,
   presentationMode: false,
+  mobileDrawerOpen: false,
   lastInstalledBarId: null,
 };
 
@@ -118,7 +119,11 @@ const valleyAlertBanner = document.getElementById('valley-slope-alert');
 
 const btnToggleFinalRoof = document.getElementById('btn-toggle-final-roof');
 const btnTopClickBuild = document.getElementById('btn-top-click-build');
+const cadToolbarOverlay = document.querySelector('.cad-toolbar-overlay');
 const btnPresentationMode = document.getElementById('btn-presentation-mode');
+const btnMobilePanel = document.getElementById('btn-mobile-panel');
+const btnCloseMobileDrawer = document.getElementById('btn-close-mobile-drawer');
+const mobileDrawerBackdrop = document.getElementById('mobile-drawer-backdrop');
 const btnTopPdf = document.getElementById('btn-top-pdf');
 const btnTopVideo = document.getElementById('btn-top-video');
 const currentTubeCard = document.getElementById('current-tube-card');
@@ -233,8 +238,8 @@ const btnVideoSave = document.getElementById('btn-video-save');
 // THREE.JS SCENE SETUP (ESTILO PLANO CAD E-05)
 // =========================================================================
 function getSafeViewportSize() {
-  const w = Math.max(320, viewport?.clientWidth || window.innerWidth - 360 || 800);
-  const h = Math.max(240, viewport?.clientHeight || window.innerHeight - 20 || 600);
+  const w = Math.max(200, viewport?.clientWidth || window.innerWidth || 800);
+  const h = Math.max(200, viewport?.clientHeight || window.innerHeight || 600);
   return { w, h };
 }
 
@@ -259,11 +264,33 @@ renderer.shadowMap.type = THREE.PCFSoftShadowMap;
 renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.04;
 
+function syncToolbarHeightVar() {
+  if (!viewport || !cadToolbarOverlay) return;
+  const h = Math.ceil(cadToolbarOverlay.getBoundingClientRect().height);
+  if (h > 0) viewport.style.setProperty('--toolbar-h', `${h}px`);
+}
+
+function setMobileDrawerOpen(open) {
+  state.mobileDrawerOpen = Boolean(open);
+  document.body.classList.toggle('mobile-drawer-open', state.mobileDrawerOpen);
+  mobileDrawerBackdrop?.classList.toggle('hidden', !state.mobileDrawerOpen);
+  btnMobilePanel?.classList.toggle('active', state.mobileDrawerOpen);
+}
+
 function syncViewportSize() {
   const { w, h } = getSafeViewportSize();
-  camera.aspect = w / h;
+  const aspect = w / h;
+  if (!state.isExporting) {
+    camera.fov = aspect < 1 ? Math.min(68, Math.max(44, 44 / Math.pow(aspect, 0.42))) : 44;
+  }
+  camera.aspect = aspect;
   camera.updateProjectionMatrix();
   renderer.setSize(w, h, false);
+  syncToolbarHeightVar();
+  syncClickBuildModeUI();
+  if (window.innerWidth > 900 && state.mobileDrawerOpen) {
+    setMobileDrawerOpen(false);
+  }
 }
 
 const controls = new OrbitControls(camera, renderer.domElement);
@@ -1438,10 +1465,13 @@ function setPresentationMode(enabled) {
 
 function syncClickBuildModeUI() {
   const isBuilder = state.appMode === 'builder';
+  const compact = window.innerWidth <= 640;
   if (btnTopClickBuild) {
     btnTopClickBuild.classList.toggle('active', isBuilder && state.clickBuildMode);
     btnTopClickBuild.textContent =
-      isBuilder && state.clickBuildMode ? '🔨 Armar con Clic (Activo)' : '🔨 Armar con Clic';
+      isBuilder && state.clickBuildMode
+        ? (compact ? '🔨 Armar ✓' : '🔨 Armar con Clic (Activo)')
+        : (compact ? '🔨 Armar' : '🔨 Armar con Clic');
   }
   btnClickModeOn?.classList.toggle('active', state.clickBuildMode);
   btnClickModeOff?.classList.toggle('active', !state.clickBuildMode);
@@ -1861,6 +1891,13 @@ function initUI() {
     setPresentationMode(!state.presentationMode);
   });
 
+  btnMobilePanel?.addEventListener('click', () => {
+    toolsPopover?.classList.add('hidden');
+    setMobileDrawerOpen(!state.mobileDrawerOpen);
+  });
+  btnCloseMobileDrawer?.addEventListener('click', () => setMobileDrawerOpen(false));
+  mobileDrawerBackdrop?.addEventListener('click', () => setMobileDrawerOpen(false));
+
   document.querySelectorAll('[data-cad-layer]').forEach((btn) => {
     btn.addEventListener('click', () => {
       const layerId = btn.dataset.cadLayer;
@@ -1873,6 +1910,7 @@ function initUI() {
   });
 
   btnBomCuts?.addEventListener('click', () => {
+    setMobileDrawerOpen(false);
     engineeringModal?.classList.remove('hidden');
     document.querySelectorAll('.eng-tab').forEach((t) => t.classList.toggle('active', t.dataset.engTab === 'cuts'));
     engTabFfd?.classList.remove('active');
@@ -1881,12 +1919,19 @@ function initUI() {
     engTabDetails?.classList.remove('active');
   });
   btnBomCsv?.addEventListener('click', downloadCsvFile);
-  btnBomPdf?.addEventListener('click', startPdfExportWorkflow);
-  btnBomVideo?.addEventListener('click', openAndStartVideoExport);
+  btnBomPdf?.addEventListener('click', () => {
+    setMobileDrawerOpen(false);
+    startPdfExportWorkflow();
+  });
+  btnBomVideo?.addEventListener('click', () => {
+    setMobileDrawerOpen(false);
+    openAndStartVideoExport();
+  });
   btnTopPdf?.addEventListener('click', startPdfExportWorkflow);
   btnTopVideo?.addEventListener('click', openAndStartVideoExport);
 
   btnTopClickBuild?.addEventListener('click', () => {
+    if (window.innerWidth <= 900) setMobileDrawerOpen(false);
     if (state.appMode !== 'builder') {
       state.clickBuildMode = true;
       setAppMode('builder');
@@ -2086,6 +2131,7 @@ function initUI() {
   // Modal Ingeniería / Cómputo FFD / Plan de Cortes / Detalles
   btnOpenEngineering?.addEventListener('click', () => {
     toolsPopover?.classList.add('hidden');
+    setMobileDrawerOpen(false);
     engineeringModal?.classList.remove('hidden');
   });
   btnCloseEngineering?.addEventListener('click', () => engineeringModal?.classList.add('hidden'));
@@ -2114,6 +2160,7 @@ function initUI() {
 
   btnDownloadPdf?.addEventListener('click', () => {
     toolsPopover?.classList.add('hidden');
+    setMobileDrawerOpen(false);
     startPdfExportWorkflow();
   });
   btnPdfRedownload?.addEventListener('click', () => {
@@ -2122,6 +2169,7 @@ function initUI() {
 
   btnOpenVideo?.addEventListener('click', () => {
     toolsPopover?.classList.add('hidden');
+    setMobileDrawerOpen(false);
     openAndStartVideoExport();
   });
   btnVideoStart?.addEventListener('click', startVideoRecordingWorkflow);
@@ -2285,8 +2333,11 @@ function animate() {
 }
 
 window.addEventListener('resize', syncViewportSize);
-if (typeof ResizeObserver === 'function' && viewport) {
-  new ResizeObserver(syncViewportSize).observe(viewport);
+window.addEventListener('orientationchange', () => setTimeout(syncViewportSize, 120));
+if (typeof ResizeObserver === 'function') {
+  const ro = new ResizeObserver(syncViewportSize);
+  if (viewport) ro.observe(viewport);
+  if (cadToolbarOverlay) ro.observe(cadToolbarOverlay);
 }
 
 // Boot en modo Plano CAD E-05 (Cómputo Real 6.00 m + Taller 1 a 1 en segunda pestaña)
